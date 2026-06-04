@@ -1,0 +1,55 @@
+[
+  {
+    "username": "john",
+    "password": "123456",
+    "email": "test@mail.com",
+    "phone": "9999999999"
+  },
+  {
+    "username": "devan",
+    "password": "$2b$10$ozSRcNsMf3Q7tOEAIx7CQOHod8ztkgW/krcIPLy.yVFJb5w5tX39q",
+    "email": "test@mail.com",
+    "phone": "9999999999"
+  },
+  {
+    "username": "deva",
+    "hashedPassword": "$2b$10$KJtk5pbo3DOmrK3lE0XTCeEa0ksfJ.pK9Utx7yG/qjnPz7SwKcwPW",
+    "email": "test@mail.com",
+    "phone": "9999999999"
+  },
+  {
+    "username": "johny",
+    "hashedPassword": "$2b$10$5sO9WCsjd2UvcKijFWTXzudM4dq4wjqMyixVpk.kbn1RBPQijGyEq",
+    "email": "test@mail.com",
+    "phone": "9999999999"
+  },
+  {
+    "username": "user4",
+    "hashedPassword": "$2b$10$.XGaOBjqFibHe3A8sAzH3eqfiCkoKBVUhiRN/MIz2H6wjoy.on5xO",
+    "phone": "9999999999",
+    "email": "test@mail.com"
+  },
+  {
+    "username": "user5",
+    "hashedPassword": "$2b$10$b772rTiSiMkiX3BlQOgQqu/HIJnLH8numtRTpLxh9CS6O1IjquhIO",
+    "phone": "9999999999",
+    "email": "test@mail.com",
+    "role": "admin"
+  },
+  {
+    "username": "user6",
+    "hashedPassword": "$2b$10$rHJ8pH2ZhKgIc10pSn9C8.QqJo7GZedNXMfXdzDTLYiPQ35XUtOk.",
+    "phone": "9999999999",
+    "email": "test@mail.com",
+    "role": "admin",
+    "createdAT": "2026-01-21T09:24:16.544Z"
+  },
+  {
+    "username": "user7",
+    "hashedPassword": "$2b$10$wmIS38G1ge/8g8KC93ibquKm7TEvGb7jVDdBWtN5jXBYD3qhJpC.e",
+    "phone": "9999999999",
+    "email": "test@mail.com",
+    "role": "admin",
+    "createdAT": "2026-02-19T08:03:01.210Z"
+  }
+]

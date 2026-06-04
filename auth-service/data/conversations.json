@@ -1,0 +1,54 @@
+[
+  {
+    "id": "c1769499510093",
+    "participants": [
+      "user6",
+      null
+    ],
+    "createdAt": "2026-01-27T07:38:30.093Z"
+  },
+  {
+    "id": "c1769499572313",
+    "participants": [
+      "user6",
+      null
+    ],
+    "createdAt": "2026-01-27T07:39:32.313Z"
+  },
+  {
+    "id": "c1769499705999",
+    "participants": [
+      "user6",
+      {
+        "targetUser": "user5"
+      }
+    ],
+    "createdAt": "2026-01-27T07:41:45.999Z"
+  },
+  {
+    "id": "c1769499714727",
+    "participants": [
+      "user6",
+      {
+        "targetUser": "user5"
+      }
+    ],
+    "createdAt": "2026-01-27T07:41:54.727Z"
+  },
+  {
+    "id": "c1769500673770",
+    "participants": [
+      "user6",
+      "user5"
+    ],
+    "createdAt": "2026-01-27T07:57:53.770Z"
+  },
+  {
+    "id": "c1771488496403",
+    "participants": [
+      "user7",
+      "user5"
+    ],
+    "createdAT": "2026-02-19T08:08:16.405Z"
+  }
+]
