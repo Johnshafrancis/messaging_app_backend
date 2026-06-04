@@ -1,0 +1,32 @@
+# Enterprise SOP Chatbot
+
+## Architecture
+
+Node.js Backend
+- Controller-Service-Repository pattern
+- JWT Authentication (in progress)
+- MongoDB
+
+Python AI Service
+- FastAPI
+- FAISS
+- Sentence Transformers
+- Ollama
+
+## Features
+
+- SOP Question Answering
+- RAG-based Retrieval
+- Clarification Questions
+- Topic Suggestions
+- Chat History
+
+## Tech Stack
+
+- Node.js
+- Express
+- MongoDB
+- Python
+- FastAPI
+- FAISS
+- Ollama
